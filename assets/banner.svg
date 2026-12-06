@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D14"/>
+      <stop offset="50%" stop-color="#131622"/>
+      <stop offset="100%" stop-color="#090A0F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2C2"/>
+      <stop offset="45%" stop-color="#E5B95C"/>
+      <stop offset="100%" stop-color="#9A6F26"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E5B95C" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F5D78E" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#E5B95C" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#E5B95C" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B0D14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow)"/>
+  <rect x="10" y="10" width="1180" height="300" rx="13" fill="none" stroke="url(#gold)" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Subtle geometric diamond grid -->
+  <g stroke="#E5B95C" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 160 L1200 160 M600 0 L600 320"/>
+    <polygon points="600,25 735,160 600,295 465,160" fill="none"/>
+    <polygon points="600,55 705,160 600,265 495,160" fill="none"/>
+  </g>
+
+  <!-- Left Crest Emblem -->
+  <g transform="translate(175, 160)">
+    <polygon points="0,-78 68,0 0,78 -68,0" fill="#121521" stroke="url(#gold)" stroke-width="2.5"/>
+    <polygon points="0,-62 52,0 0,62 -52,0" fill="none" stroke="url(#gold)" stroke-opacity="0.45" stroke-width="1"/>
+    <!-- Stylized Aether Blade + A Crest -->
+    <path d="M0,-48 L12,-8 L0,48 L-12,-8 Z" fill="url(#gold)"/>
+    <path d="M-28,6 L0,-18 L28,6 L20,12 L0,-5 L-20,12 Z" fill="#FFF2C2" fill-opacity="0.9"/>
+    <circle cx="0" cy="-6" r="4" fill="#0B0D14"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="290" y="138" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="6" fill="url(#gold)">AETHER TEAM</text>
+  <rect x="290" y="156" width="640" height="2" fill="url(#goldLine)"/>
+  <text x="292" y="192" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="500" letter-spacing="1.5" fill="#E6E1D3">Next-Generation Minecraft 1.21.4+ RPG Engine &amp; Animation Ecosystem</text>
+  <text x="292" y="226" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="16" letter-spacing="2" fill="#9FA6B8">次世代高版本全栈 RPG 引擎 · 独立骨骼动作库 · 开源核心与创作者生态</text>
+
+  <!-- Corner accents -->
+  <path d="M24,44 L24,24 L44,24 M1156,24 L1176,24 L1176,44 M24,276 L24,296 L44,296 M1156,296 L1176,296 L1176,276" fill="none" stroke="url(#gold)" stroke-width="2" stroke-opacity="0.7"/>
+</svg>
