@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="../assets/banner.svg" alt="Aether Team Banner" width="100%" />
+  <img src="../assets/logo.jpg" alt="AetherTeam Official Logo" width="220" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Minecraft-1.21.4+-E5B95C?style=for-the-badge&logo=minecraft&logoColor=111" alt="Minecraft 1.21.4+" />
-  <img src="https://img.shields.io/badge/Fabric-0.20+-DBD0B4?style=for-the-badge&logo=fabric&logoColor=111" alt="Fabric" />
-  <img src="https://img.shields.io/badge/Paper_%26_Velocity-1.21.4-4B9EFF?style=for-the-badge&logo=papermc&logoColor=fff" alt="Paper & Velocity" />
-  <img src="https://img.shields.io/badge/Java_21_%2F_Kotlin-Modern_Stack-7F52FF?style=for-the-badge&logo=kotlin&logoColor=fff" alt="Java 21 & Kotlin" />
-  <img src="https://img.shields.io/badge/Model-Open_Core_%2B_Ecosystem-2EA043?style=for-the-badge" alt="Open Core" />
+  <img src="https://img.shields.io/badge/Minecraft-1.21.4+-7C6BF2?style=for-the-badge&logo=minecraft&logoColor=fff" alt="Minecraft 1.21.4+" />
+  <img src="https://img.shields.io/badge/Fabric-0.20+-18181F?style=for-the-badge&logo=fabric&logoColor=fff" alt="Fabric" />
+  <img src="https://img.shields.io/badge/Paper_%26_Velocity-1.21.4-242938?style=for-the-badge&logo=papermc&logoColor=7C6BF2" alt="Paper & Velocity" />
+  <img src="https://img.shields.io/badge/Java_21_%2F_Kotlin-Modern_Stack-7C6BF2?style=for-the-badge&logo=kotlin&logoColor=fff" alt="Java 21 & Kotlin" />
+  <img src="https://img.shields.io/badge/Open_Core-Creator_Ecosystem-1F2430?style=for-the-badge" alt="Open Core" />
 </p>
 
 <p align="center">
-  <b>Building the modern, open-core RPG UI, 3D Model, Over-the-Shoulder Camera &amp; Skeletal Animation ecosystem for Minecraft 1.21.4+.</b><br/>
-  <sub>打造面向 Minecraft 1.21.4+ 的次世代开源 RPG 引擎、骨骼动作基础库与创作者生态</sub>
+  <b>Next-Generation Minecraft 1.21.4+ RPG Engine &amp; Skeletal Animation Ecosystem</b><br/>
+  <sub>打造面向 Minecraft 1.21.4+ 的次世代开源 RPG 引擎、独立骨骼动作库与创作者生态</sub>
 </p>
 
 ---
@@ -46,7 +46,7 @@
 
 ---
 
-## ✨ Why Aether? / 为什么选择 Aether？
+## ✨ Why AetherTeam? / 为什么选择 AetherTeam？
 
 | Dimension | Legacy 1.12.2 Engines | Aether Ecosystem (1.21.4+) |
 | :--- | :--- | :--- |
@@ -73,7 +73,7 @@ AetherAnimApi.playAction(player, "aether:sword_basic_slash")
 
 ---
 
-## 🗺️ Roadmap & Ecosystem Model / 开源与生态规划
+## 🗺️ Open-Core & Creator Ecosystem / 开源与生态规划
 
 - **Open-Source Core (Free Forever)**
   - `AetherAnimLib` (Client Fabric Mod + Server Sync API + `F8`/`F9` Studio Calibration Tools)
@@ -85,5 +85,5 @@ AetherAnimApi.playAction(player, "aether:sword_basic_slash")
 ---
 
 <p align="center">
-  <sub>Crafted with precision by <b>AtherTeam-s</b> · Built for the next generation of Minecraft RPG servers.</sub>
+  <sub>Crafted with precision by <b>AetherTeam</b> · Built for the next generation of Minecraft RPG servers.</sub>
 </p>
